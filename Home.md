@@ -20,4 +20,4 @@ Nothing here.
 
 ### For contributors
 
-Nothing here.
+[Publish a new package version to NPM](https://github.com/tonghoangvu/read-vietnamese-number/wiki/Publish-a-new-package-version-to-NPM)
