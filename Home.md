@@ -18,6 +18,6 @@ If you're interested in my work, please sponsor me at https://github.com/sponsor
 
 Nothing here.
 
-### For developers
+### For contributors
 
 Nothing here.
