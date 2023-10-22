@@ -46,4 +46,10 @@ git push --tags # Push tags
 
 ## Trigger workflow
 
+Trigger and wait the `publish-package` complete, and check if there are any errors. Verify the newest version available on NPM.
+
+Need reviewer and wait time.
+
+![image](https://github.com/tonghoangvu/read-vietnamese-number/assets/64119341/37aa27aa-8d14-48a5-bab5-8afe6862a5ef)
+
 Update later.
