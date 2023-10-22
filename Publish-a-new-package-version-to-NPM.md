@@ -7,7 +7,7 @@ Follow these steps:
 
 ## Checkout local `main` branch
 
-Make sure the local `main` branch has the latest code.
+Checkout and make sure the local `main` branch has the latest code.
 
 ```bash
 git checkout main
