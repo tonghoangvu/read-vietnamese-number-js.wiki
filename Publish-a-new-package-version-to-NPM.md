@@ -7,7 +7,7 @@ Follow these steps:
 
 ## Checkout local `main` branch
 
-Checkout and make sure the local `main` branch has the latest code.
+Checkout and make sure the local `main` branch have the latest code.
 
 ```bash
 git checkout main
@@ -46,12 +46,10 @@ git push --tags # Push tags
 
 ## Trigger workflow
 
-Trigger and wait the `publish-package` complete, and check if there are any errors. Verify the newest version available on NPM.
+Trigger and wait for the `publish-package` to complete, and check if there are any errors. Verify the newest version available on NPM.
 
-Need reviewer and wait time.
+Once completed, you will receive a successful email.
 
 ![image](https://github.com/tonghoangvu/read-vietnamese-number/assets/64119341/37aa27aa-8d14-48a5-bab5-8afe6862a5ef)
 
-Update latest tag for current release.
-
-Update later.
+**Note:** if you're facing deployment error like [this](https://github.com/tonghoangvu/read-vietnamese-number/actions/runs/12177566924/attempts/1), please update the NPM token in the repository secret.
