@@ -7,17 +7,18 @@ I hope you find the information you need here 😊
 
 Quick links:
 
-- GitHub repository at https://github.com/tonghoangvu/read-vietnamese-number
-- NPM package at https://www.npmjs.com/package/read-vietnamese-number
+- GitHub repository: https://github.com/tonghoangvu/read-vietnamese-number
+- NPM package: https://www.npmjs.com/package/read-vietnamese-number
+- Demo web: https://tonghoangvu.github.io/read-vietnamese-number/
 
 If you're interested in my work, please sponsor me at https://github.com/sponsors/tonghoangvu.
 
 ## Guides
 
-### For users
+### User guides
 
 Nothing here.
 
-### For contributors
+### Contributor guides
 
 [Publish a new package version to NPM](https://github.com/tonghoangvu/read-vietnamese-number/wiki/Publish-a-new-package-version-to-NPM)
