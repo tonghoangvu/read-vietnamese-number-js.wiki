@@ -1,5 +1,5 @@
-https://github.com/tonghoangvu/read-vietnamese-number
+[GitHub repository](https://github.com/tonghoangvu/read-vietnamese-number)
 
-https://www.npmjs.com/package/read-vietnamese-number
+[NPM package](https://www.npmjs.com/package/read-vietnamese-number)
 
-https://tonghoangvu.github.io/read-vietnamese-number/
+[Demo web](https://tonghoangvu.github.io/read-vietnamese-number/)
