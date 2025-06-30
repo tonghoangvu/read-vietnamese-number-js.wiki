@@ -8,6 +8,10 @@ https://vungoi.vn/lop-5/chi-tiet-ly-thuyet-hang-cua-so-thap-phan-doc-viet-so-tha
 
 https://www.facebook.com/watch/?v=836117030255128
 
+https://viblo.asia/p/bai-toan-doc-so-thanh-chu-phan-1-phan-tich-de-va-nhung-manh-ghep-dau-tien-6J3Zg0OBlmB
+
+https://viblo.asia/p/bai-toan-doc-so-thanh-chu-phan-2-hoan-chinh-chuong-trinh-duoi-100-dong-code-E375z6wd5GW
+
 ## Read small numbers < 100 and edge cases
 
 
