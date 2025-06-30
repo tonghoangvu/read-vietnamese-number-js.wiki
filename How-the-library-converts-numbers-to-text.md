@@ -4,9 +4,11 @@
 
 https://vi.wikipedia.org/wiki/H%E1%BB%87_%C4%91%E1%BA%BFm_ti%E1%BA%BFng_Vi%E1%BB%87t
 
+https://vungoi.vn/lop-5/chi-tiet-ly-thuyet-hang-cua-so-thap-phan-doc-viet-so-thap-phan-5b7e645e70d10c855f4ecbf5.html
+
 https://www.facebook.com/watch/?v=836117030255128
 
-## Read small numbers < 1000 and edge cases
+## Read small numbers < 100 and edge cases
 
 
 
