@@ -1,1 +1,39 @@
-To be done.
+## Background
+
+**Note:** The library make personal decisions at some edge cases, this is because there's no official sources about how to read these cases in Vietnamese. So, as a Vietnamese person, I chose the most familiar way to me. Pls report if you have any concerns.
+
+https://vi.wikipedia.org/wiki/H%E1%BB%87_%C4%91%E1%BA%BFm_ti%E1%BA%BFng_Vi%E1%BB%87t
+
+https://www.facebook.com/watch/?v=836117030255128
+
+## Read small numbers < 1000 and edge cases
+
+
+
+## Read the integral part
+
+General rules
+
+Grouping rules for very large numbers
+
+## Read the fractional part
+
+Case 1 digits
+
+Case 2 digits
+
+Case 3 digits
+
+A lot of digits
+
+## Other technical decisions
+
+The library uses an array of words instead of string internally, in order to support customizing the separator. So that, you can easily build the output like this (a new line character as separator).
+
+```
+một
+trăm
+nghìn
+đơn
+vị
+```
