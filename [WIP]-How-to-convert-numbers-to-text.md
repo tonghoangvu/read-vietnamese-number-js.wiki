@@ -43,3 +43,14 @@ nghìn
 đơn
 vị
 ```
+
+The library must be able to handle these customization items:
+
+- separator (1 space, \n,...)
+- nghìn/ngàn
+- chấm/phẩy
+- linh/lẻ
+- đơn vị/đồng
+- tỉ/tỷ
+- âm/trừ
+- mười tư/mười bốn???
