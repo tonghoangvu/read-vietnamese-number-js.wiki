@@ -1,3 +1,5 @@
+This text explains how the library works internally to convert numbers to text. It's also giving some technical and semantic decision made by me.
+
 ## Background
 
 **Disclaimer:** 
