@@ -1,5 +1,7 @@
 ## Background
 
+**Disclaimer:** 
+
 **Note:** The library make personal decisions at some edge cases, this is because there's no official sources about how to read these cases in Vietnamese. So, as a Vietnamese person, I chose the most familiar way to me. Pls report if you have any concerns.
 
 https://vi.wikipedia.org/wiki/H%E1%BB%87_%C4%91%E1%BA%BFm_ti%E1%BA%BFng_Vi%E1%BB%87t
@@ -18,19 +20,15 @@ https://viblo.asia/p/bai-toan-doc-so-thanh-chu-phan-2-hoan-chinh-chuong-trinh-du
 
 ## Read the integral part
 
-General rules
-
-Grouping rules for very large numbers
+- General rules
+- Grouping rules for very large numbers: skipping empty period, flattening "ti" level
 
 ## Read the fractional part
 
-Case 1 digits
-
-Case 2 digits
-
-Case 3 digits
-
-A lot of digits
+- Case 1 digits
+- Case 2 digits
+- Case 3 digits
+- A lot of digits
 
 ## Other technical decisions
 
