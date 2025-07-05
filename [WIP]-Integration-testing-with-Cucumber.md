@@ -1,5 +1,9 @@
 ## Integration Test Cases
 
+### Bundle
+
+Inspect the bundle structure: README.md, LICENSE, package.json at root, dist/esm|cjs/<files>
+
 ### Dataset
 
 Test general cases:
