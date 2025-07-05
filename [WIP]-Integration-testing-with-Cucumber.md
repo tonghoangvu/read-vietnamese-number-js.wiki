@@ -4,6 +4,8 @@
 
 Inspect the bundle structure: README.md, LICENSE, package.json at root, dist/esm|cjs/<files>
 
+Test code example xem có tương thích bằng JS không, đừng dùng TS.
+
 ### Dataset
 
 Test general cases:
