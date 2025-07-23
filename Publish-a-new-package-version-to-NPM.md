@@ -1,3 +1,5 @@
+**Note:** do not publish a new version without changes in the library functionality.
+
 Follow these steps:
 
 - Checkout local `main` branch
