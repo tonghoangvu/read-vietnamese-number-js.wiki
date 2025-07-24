@@ -2,9 +2,11 @@
 
 ### Bundle
 
-Inspect the bundle structure: README.md, LICENSE, package.json at root, dist/esm|cjs/<files>
+Inspect the bundle structure: README.md, LICENSE, package.json at root, dist/esm|cjs/<files>, bin/cli.js
 
 Test code example xem có tương thích bằng JS không, đừng dùng TS.
+
+Test npx command
 
 ### Dataset
 
