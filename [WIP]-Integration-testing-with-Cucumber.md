@@ -30,8 +30,8 @@ In node, when `require()` with type: commonjs -> work. When `import` with type: 
 In browser and import ESM from CDN -> work.
 
 Version constraints:
-- Minimum node version (should put to package.json too): test on multiple node.js version with GA matrix
-- Minimum JS version
+- Minimum node version (should put to package.json too): test on multiple node.js version with GA matrix: Node 12 min
+- Minimum JS version: ES6
 
 Security testings:
 - npm audit
