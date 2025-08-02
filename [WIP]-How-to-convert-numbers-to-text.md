@@ -50,7 +50,10 @@ The library must be able to handle these customization items:
 - nghìn/ngàn
 - chấm/phẩy
 - linh/lẻ
+- lăm/nhăm
 - đơn vị/đồng
 - tỉ/tỷ
 - âm/trừ
 - mười tư/mười bốn???
+- **không trăm nghìn** không trăm lẻ một
+- ba cham muoi bon don vi (số không dấu)
