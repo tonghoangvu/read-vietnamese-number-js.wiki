@@ -1,7 +1,9 @@
-Welcome to the read-vietnamese-number wiki!
+Welcome to the `read-vietnamese-number` wiki!
 
 This is the place where I write documentation about the project.
 I hope you find the information you need here 😊
+
+Most of the content here is written in English and not yet completed, but it's worth to take a look.
 
 ## Getting started
 
